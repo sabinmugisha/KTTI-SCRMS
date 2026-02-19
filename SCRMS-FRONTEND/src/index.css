@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-midnight: #0f172a;
+  --color-emerald-accent: #10b981;
+}
